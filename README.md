@@ -8,7 +8,7 @@ I’m a Data Science student (Data Engineering specialisation) who enjoys using 
 
 ## 🎓 Education
 - **Ngee Ann Polytechnic** — Diploma in Data Science (Data Engineering)  
-  CGPA: 3.75 | Expected Graduation: Apr 2027  
+  Expected Graduation: Apr 2027  
 - **Christ Church Secondary School** — Singapore-Cambridge GCE O-Level
 
 ---
