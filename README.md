@@ -47,7 +47,7 @@ I’m a Data Science student (Data Engineering specialisation) who enjoys using 
 
 
 ## 📁 Projects
-- (●'◡'●) Checkout my github profile!
+- (●'◡'●) Checkout my github profile! Send me an email for access!
 
 ---
 ## 🤝 Let’s Connect!
