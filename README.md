@@ -1,5 +1,4 @@
 # Hi, I’m Javier 👋✨
-## I am currently looking for polytechnic internships on any data science related fields. So feel free to email me!
 
 Fueling the next generation of customer personalization and competitive advantage with **data science** expertise.  
 I’m a Data Science student (Data Engineering specialisation) who enjoys using Python, SQL, and BI tools to drive operational efficiency and better decision-making—especially in retail and performance-focused environments.
